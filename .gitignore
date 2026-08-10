@@ -1,0 +1,74 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Local environments
+.env
+.venv/
+venv/
+env/
+
+# Patient data, extracted features, model weights, and run outputs
+data/
+datasets/
+results/
+outputs/
+runs/
+checkpoints/
+models/
+logs/
+wandb/
+mlruns/
+*.npz
+*.npy
+*.pkl
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.parquet
+*.feather
+*.csv
+*.json
+
+# Whole-slide images and patch images
+*.svs
+*.ndpi
+*.mrxs
+*.scn
+*.vms
+*.vmu
+*.bif
+*.tif
+*.tiff
+*.png
+*.jpg
+*.jpeg
+
+# Manuscript and generated document files
+paper/
+literature/
+*.docx
+*.pdf
+*.tex
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.xlsx
+*.xls
+
+# Local configuration and archives
+*.local.yaml
+*.local.yml
+*.zip
+*.tar
+*.gz
+
+# Downloaded third-party repositories should not be committed here.
+UNI-main*/
+WSI_Normalizer-master/
